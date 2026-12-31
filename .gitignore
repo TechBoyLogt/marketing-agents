@@ -1,0 +1,21 @@
+.claude/settings.local.json
+exports/
+~$*
+node_modules/
+leads/local.json
+leads/uitsluiten.txt
+# The sales reviewer's own call list (names, numbers, call notes): personal data, never in git. Point to it from leads/local.json.
+leads/*.xlsx
+leads/*.csv
+logs/
+tools/run-leads.ps1
+
+# Generated output: the .md / .csv / .html is the source and stays in git; these are rebuilt with
+# npm run word / npm run leads:excel, and go to a shared folder for the reviewers. Images stay in git (pages use them).
+drafts/**/*.docx
+drafts/**/*.xlsx
+# Exception: answers filled in by a person are real input, not a copy
+!drafts/**/*ingevuld*.docx
+
+# Optional: keep lead lists (they name decision-makers) out of a public fork
+# drafts/sales/*leads*

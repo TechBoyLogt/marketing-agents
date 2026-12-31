@@ -1,0 +1,19 @@
+{
+  "name": "marketing-agents-template",
+  "private": true,
+  "description": "Tools for the marketing agents workspace",
+  "scripts": {
+    "word": "node tools/md2docx.js",
+    "leads:uitsluiten": "node tools/leads.js uitsluiten",
+    "leads:check": "node tools/leads.js check",
+    "leads:excel": "node tools/leads.js excel",
+    "leads:overzicht": "node tools/leads.js overzicht",
+    "nieuws": "node tools/nieuws.mjs",
+    "kaart": "node tools/kaart.mjs",
+    "weekrun": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/weekrun.ps1"
+  },
+  "dependencies": {
+    "docx": "9.5.1",
+    "exceljs": "4.4.0"
+  }
+}

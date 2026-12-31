@@ -1,0 +1,99 @@
+{
+  "_uitleg": "Instellingen voor /leads. Alle waarden hieronder zijn voorbeelden: pas ze aan op je eigen bedrijf. Per week wordt een sector uit de rotatie gekozen op ISO-weeknummer; kansen bepaalt de classificatie per lead. Pad naar je eigen bellijst NIET hier maar in leads/local.json (staat niet in git).",
+  "aantalPerWeek": 15,
+  "leadsDoc": {
+    "_uitleg": "Vul in: het ene leads-doc (Claude Docs) met tab Overzicht + een tab per week. /leads voegt elke week een tab toe. Alleen delen met wie belt (bevat namen van directeuren).",
+    "slug": "",
+    "link": "",
+    "overzichtTab": "",
+    "overzichtBody": "",
+    "tabOrder": "'b' + (999999 - jaarweek), nieuwste week bovenaan"
+  },
+  "medewerkers": "11-200",
+  "medewerkersUitleg": "Bedrijfsgrootte waarop gefilterd wordt.",
+  "functies": [
+    "directeur-eigenaar",
+    "operationeel manager",
+    "IT-manager"
+  ],
+  "kansen": {
+    "_uitleg": "Elke lead krijgt in kolom Kans een of meer labels (met \" + \" ertussen, sterkste eerst). Alleen labels uit deze lijst. Een label vraagt een concreet, publiek signaal; geen signaal = geen label.",
+    "Training": {
+      "dienst": "Training voor teams",
+      "signalen": [
+        "bedrijf of vacatures noemen het onderwerp van de training, maar zonder aanpak",
+        "veel kantoor- of kennismedewerkers",
+        "opleidingsbudget of eigen academy op de site"
+      ],
+      "instap": "Training",
+      "nietAls": "het bedrijf heeft al zo'n cursus gevolgd of biedt die zelf aan"
+    },
+    "Platform": {
+      "dienst": "Het product (<PRODUCT>)",
+      "signalen": [
+        "werkt met gevoelige klant-, project- of persoonsgegevens",
+        "meerdere afdelingen of vestigingen die kennis en documenten delen",
+        "noemt informatiebeveiliging of privacy"
+      ],
+      "instap": "Platform-demo"
+    },
+    "Custom work": {
+      "dienst": "Software op maat (planning, koppelingen, automatisering)",
+      "signalen": [
+        "handmatige processen zichtbaar: planning in spreadsheets, papieren formulieren",
+        "vacatures die repetitief administratief werk beschrijven",
+        "meerdere systemen die niet koppelen"
+      ],
+      "instap": "Verkennend gesprek"
+    },
+    "Technology partner": {
+      "dienst": "Vaste technologiepartner voor bedrijven die digitaal nog weinig doen maar financieel gezond zijn",
+      "signalen": [
+        "financieel gezond volgens openbare jaarrekening (eigen vermogen, groei, investeringen)",
+        "lang bestaand bedrijf, sterke positie in een niche",
+        "digitaal weinig zichtbaar: verouderde website, geen online formulieren, geen IT-vacatures"
+      ],
+      "instap": "Kennismaking",
+      "let op": "een webbureau in de footer is geen reden om af te vallen; noem het als bestaande digitale partner"
+    }
+  },
+  "combinaties": "Gebruik combinaties als beide signalen er zijn, bijv. \"Training + Platform\".",
+  "mix": {
+    "_uitleg": "Richtlijn per week, geen quotum: lever minder als er geen goede leads zijn.",
+    "Technology partner": 3,
+    "Custom work": 2
+  },
+  "technologiepartnerSectoren": [
+    "groothandel",
+    "transport en logistiek"
+  ],
+  "regioUitleg": "Er wordt per regiocluster gebeld (een paar plaatsen bij elkaar), niet per stad. /leads zoekt in het cluster met status 'nu'; de sector wisselt per week (sectorRotatie). Is een cluster af, zet het op 'gedaan' en het volgende op 'nu'. Elk cluster: naam, plaatsen (lijst van plaatsnamen), status (nu / later / gedaan).",
+  "regios": [
+    {
+      "naam": "Example region",
+      "plaatsen": [
+        "<Town A>",
+        "<Town B>"
+      ],
+      "status": "nu"
+    }
+  ],
+  "sectorRotatieUitleg": "Voorbeeldsectoren, per week gewisseld. Zet de sectoren met de beste respons vaker in de lijst.",
+  "sectorRotatie": [
+    "accountancy",
+    "technologie",
+    "zorg"
+  ],
+  "grotegroep": "Bedrijf hoort bij een groep buiten de omvang: alleen Training (opleidingsbudget ligt vaak bij de vestiging), geen Platform, Custom work of Technology partner (IT-keuzes liggen bij de groep).",
+  "lessenBelronde": {
+    "_uitleg": "Vul hier in wat je leert van je eigen belrondes (geen namen of notities van echte gesprekken). Onderstaande regels zijn voorbeelden. Gebruik dit bij het zoeken en in Waarom/Signaal.",
+    "watWerkt": [
+      "voorbeeld: noem welke systemen een bedrijf publiek gebruikt, bijv. in vacatures",
+      "voorbeeld: bij kleinere bedrijven is de directeur of eigenaar de beslisser"
+    ],
+    "vaakAfgewezen": [
+      "voorbeeld: 'er is al een partij': zoek naar een publiek teken van een bestaande partner en zet het in Signaal",
+      "voorbeeld: te klein of weinig kantoorwerk"
+    ]
+  }
+}

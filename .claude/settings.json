@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "../website",
+      "../blogs"
+    ],
+    "deny": [
+      "mcp__claude_ai_Gmail",
+      "mcp__claude_ai_Microsoft_365",
+      "mcp__claude_ai_Slack",
+      "mcp__claude_ai_Google_Calendar",
+      "mcp__claude_ai_HubSpot",
+      "mcp__claude_ai_Intercom"
+    ]
+  }
+}
